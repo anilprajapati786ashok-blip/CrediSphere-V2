@@ -1,0 +1,5 @@
+node_modules/
+.env
+dist/
+backend/data/backups/*
+!backend/data/backups/.gitkeep
